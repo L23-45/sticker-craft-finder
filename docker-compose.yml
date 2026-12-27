@@ -1,0 +1,6 @@
+services:
+  sticker-craft:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./examples:/app/examples
